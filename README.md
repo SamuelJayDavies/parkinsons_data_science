@@ -1,10 +1,7 @@
 
-Open In Colab
+VIEW FULL REPORT IN FILE NAMED REPORT.IPYNB
+
 Name: Samuel Davies
-
-Student Number: 2214477
-
-House: Lovelace
 
 Problem: Can voice measurements accurately diagnose Parkinson's Disease
 Imports
